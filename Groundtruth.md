@@ -20,7 +20,7 @@ You should make one groundtruth for every deployment you want to detect B calls 
 - MATLAB 2013b (or later)
 - [Triton](https://github.com/MarineBioAcousticsRC/Triton)
 
-## Steps
+## Make a groundtruth
 1. Open Matlab and start Triton
 2. Open the LTSA for the dataset you want to make a groundtruth for
 3. Scan through the data during the appropriate month for a section of calls to log
