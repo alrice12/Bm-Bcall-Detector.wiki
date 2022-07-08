@@ -1,0 +1,1 @@
+Here are the steps to generate a kernel to use when running the Bm-Bcall-Detector
