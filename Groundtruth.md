@@ -24,6 +24,8 @@ You should make one groundtruth for every deployment you want to detect B calls 
 1. Open Matlab and start Triton
 2. Open the LTSA for the dataset you want to make a groundtruth for
 3. Scan through the data during the appropriate month for a section of calls to log
+   - Optimal window settings for the LTSA: 1 hour plot length, 0-300 Hz, Brightness 20 dB, Contrast 250%
+   - Optimal window settings for the spectrogram: 60 s plot length, 0-200 Hz, FFT 2000, Overlap 90%, Brightness 20 dB, Contrast 250 %.
    - Look for a sequence of strong, continuous calls
    - If you log a sequence of calls contained within one xwav file, things will be easier later on
 4. Once you have located a sequence of calls to log, begin logging the start times of each indididual call
