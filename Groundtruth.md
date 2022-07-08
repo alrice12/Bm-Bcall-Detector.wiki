@@ -1,9 +1,9 @@
 # How to make a groundtruth
 For the Bm-Bcall-Detector
 
-### Description
+## Description
 
-Before you can run the automated detector on a deployment, you need a groundtruth. The groundtruth is a section of a dataset from which B calls have been manually picked and logged. By comparing the calls you find to the calls the detector finds, we can ensure that the detector is performing optimally on individual datasets.  
+Before you can run the automated detector on a deployment, you need a groundtruth. The groundtruth is a section of a dataset from which B calls have been manually picked and logged. By comparing the calls *you* find to the calls the detector finds, we can ensure that the detector is performing optimally on individual datasets.  
 
 The month in which to make a groundtruth, as well as the number of calls the groundtruth should contain, can vary based on the region your data is from. 
 
@@ -16,16 +16,16 @@ For data in SOCAL, groundtruths are generally made for the following months:
 
 You should make one groundtruth for every deployment you want to detect B calls in. For example, if a deployment recorded from August to January, the groundtruth for that deployment should be made in October.
 
-### Requirements
+## Requirements
 - MATLAB 2013b (or later)
 - [Triton](https://github.com/MarineBioAcousticsRC/Triton)
 
-### Steps
+## Steps
 1. Open Matlab and start Triton
 2. Open the LTSA for the dataset you want to make a groundtruth for
 3. Scan through the data during the appropriate month for a section of calls to log
-   - You're looking for a sequence of strong, continuous calls
-   - **note:** if you log a sequence of calls contained within one xwav file, things will be easier later on
+   - Look for a sequence of strong, continuous calls
+   - If you log a sequence of calls contained within one xwav file, things will be easier later on
 4. Once you have located a sequence of calls to log, begin logging the start times of each indididual call
 5. Continue logging call start times until you have logged the appropriate number of calls for the month
 6. Close the log in Triton
@@ -33,5 +33,9 @@ You should make one groundtruth for every deployment you want to detect B calls 
 7. Make a note of the time of the first and last calls you logged and save this information somewhere
 8. Convert the column containing the start time of your calls into number format
 
-![excel-num](https://user-images.githubusercontent.com/54909460/178076413-d7ca491b-65f3-4cbf-b14c-6689ae9f986a.png)
+![excel-num](https://user-images.githubusercontent.com/54909460/178076886-1ff29003-89bc-4d33-a33d-c29a92e9c8e5.png)
 
+9. Save your log
+
+## Next steps
+If you've already [generated a kernel](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Kernel), you are now ready to [determine a threshold](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Threshold)
