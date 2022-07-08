@@ -17,7 +17,7 @@
 - Matlab basics
 - Opening LTSAs and logging calls in [Triton](https://github.com/MarineBioAcousticsRC/Triton)
 
-## The Bm-Bcall-Detector step-by-step
+## Getting started
 
 ### Setting up Nilus
 
@@ -36,5 +36,5 @@ There a few things we need before we can jump in and run the Bm-Bcall-Detector:
 
    The threshold is a parameter that the detector uses, which is based on groundtruth performance. You can't calculate a threshold without first making a groundtruth and a kernel
 
-### Run the detector
+## Run the detector
 Now that you have an appropriate groundtruth, kernel, and threshold for your dataset, you can start detecting blue whale B calls! 
