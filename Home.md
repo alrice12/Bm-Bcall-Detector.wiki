@@ -47,7 +47,7 @@ Java classes). To automatically get this correctly configured:
 
 6. Restart MATLAB when prompted
 
-💡**Tip:** Nilus is a standalone Java archive library. The Nilus package is an API that creates XML detection
+   💡**Tip:** Nilus is a standalone Java archive library. The Nilus package is an API that creates XML detection
 documents, which can be uploaded to the [Tethys](https://tethys.sdsu.edu/) database. If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
  
 ### Items you will need
@@ -101,9 +101,9 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 
 10. If everything looks correct, click Yes 
 
-💡 **Tip 1:** If Example_params.m has the correct parameter values but they are incorrect in the popup, click No and try typing `which Example_params.m` in the command window. Begin at Step 6 and the correct values should appear in the pop up window
+    💡 **Tip 1:** If Example_params.m has the correct parameter values but they are incorrect in the popup, click No and try typing `which Example_params.m` in the command window. Begin at Step 6 and the correct values should appear in the pop up window
 
-💡 **Tip 2:** If the Project/Site/Deployment for the dataset you are trying to run is not found in the HARP database (or it’s in a different format), a box will pop up requesting you to manually enter in that information. If this happens, there will be no xml output, only xls.
+    💡 **Tip 2:** If the Project/Site/Deployment for the dataset you are trying to run is not found in the HARP database (or it’s in a different format), a box will pop up requesting you to manually enter in that information. If this happens, there will be no xml output, only xls.
 
 11. The detector should start running through all the xwavs in your chosen directory. You can see its progress in the command window
 
@@ -114,20 +114,20 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 13. Open the XML detection file with an XML editor ([Notepad++](https://notepad-plus-plus.org/downloads/) is a good one)
 
 14. Verify that the following are correct in the XML and edit if necessary:
-   - Project
-   - Site
-   - Deployment
-   - UserID
-   - Start effort
-   - End effort
+    - Project
+    - Site
+    - Deployment
+    - UserID
+    - Start effort
+    - End effort
 
 15. Detections that occur from February to May will need to be manually checked for false detections. If your XML file has detections during those months you will need to open the LTSA for the dataset in Triton and check if there actually were calls for those detections. If you find that there is no call for a detection, delete that entry in the XML file
 
-   💡 **Tip:** In SOCAL, blue whales B calls are rare from February to May and so the detector does not perform as well during these months. False detections can often be attributed to anthropogenic noise sources. 
+    💡 **Tip:** In SOCAL, blue whales B calls are rare from February to May and so the detector does not perform as well during these months. False detections can often be attributed to anthropogenic noise sources. 
 
 16. Whether or not you checked/deleted detections, save the edited XML into a new folder (you don’t want to overwrite the unedited detections)
 
-   💡 **Tip:** For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
+    💡 **Tip:** For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
 
 17. Once you have an XML file that has been checked for false calls, if necessary, it can be submitted to the Tethys database
 
