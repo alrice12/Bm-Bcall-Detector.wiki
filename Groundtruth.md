@@ -21,7 +21,7 @@ You should make one groundtruth for every deployment you want to detect B calls 
 - [Triton](https://github.com/MarineBioAcousticsRC/Triton)
 
 ## Make a groundtruth
-1. Open Matlab and start Triton
+1. Open MATLAB and start Triton
 
 2. Open the LTSA for the dataset you want to make a groundtruth for
 
@@ -29,7 +29,7 @@ You should make one groundtruth for every deployment you want to detect B calls 
    - Optimal window settings for the LTSA: 1 hour plot length, 0-300 Hz, Brightness 20 dB, Contrast 250%
    - Optimal window settings for the spectrogram: 60 s plot length, 0-200 Hz, FFT 2000, Overlap 90%, Brightness 20 dB, Contrast 250%
    - Look for a sequence of strong, continuous calls
-   - If you log a sequence of calls contained within one xwav file, things will be easier later on
+   - 💡 **Tip:** If you log a sequence of calls contained within one xwav file, things will be easier later on
 
 4. Once you have located a sequence of calls to log, begin logging the start times of each indididual call
 
