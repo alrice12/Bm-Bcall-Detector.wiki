@@ -12,7 +12,7 @@ For data in SOCAL, groundtruths are generally made for the following months:
    - December (200 calls)
    - June (200 calls) 
 
-💡 October represents the peak calling season and so we log more calls in order to capture a better sample of the data. June and December represent the start and end of the calling season, respectively. However, if you needed to make a groundtruth in a different month you could still do that (e.g., a November groundtruth should have around 300 calls). 
+💡**Tip:** October represents the peak calling season and so we log more calls in order to capture a better sample of the data. June and December represent the start and end of the calling season, respectively. However, if you needed to make a groundtruth in a different month you could still do that (e.g., a November groundtruth should have around 300 calls). 
 
 You should make one groundtruth for every deployment you want to detect B calls in. For example, if a deployment recorded from August to January, the groundtruth for that deployment should be made in October.
 
