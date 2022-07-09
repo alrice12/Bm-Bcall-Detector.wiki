@@ -22,7 +22,7 @@ The same kernel can be used for all sites within in a region.
 ## Generate the kernel
 1. Update kernel_gen.m with the appropriate deployment information
 
-![kernelgen](https://user-images.githubusercontent.com/54909460/178086114-91c2e9e2-ad2b-4d28-aee2-502e4d865288.png)
+![kernelgen](https://user-images.githubusercontent.com/54909460/178086961-6aee2bd6-e205-4cb7-9213-163111ec5135.png)
 
 2. Run Triton (you may need to remove other version of triton from your path to ensure that 'triton1.81.20161114-kernel' is the version that opens)
 
@@ -69,9 +69,9 @@ The same kernel can be used for all sites within in a region.
 ![loadkernpicks](https://user-images.githubusercontent.com/54909460/178086701-1d204f75-474d-44e1-91a5-233cb9bee0a9.png)
 
 17. Run loadKernelPicks.m
-   - If you get an error, that’s ok
-   - Double check that the Calls variable is as big as you expect (number of calls x 5 points)
-   - The kernel variable is the average of all the calls you measured
+    - If you get an error, that’s ok
+    - Double check that the Calls variable is as big as you expect (number of calls x 5 points)
+    - The kernel variable is the average of all the calls you measured
  
 18. Note the kernel values somewhere (they will be used for running the B call detector)
 
