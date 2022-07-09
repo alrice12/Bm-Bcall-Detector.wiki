@@ -5,6 +5,8 @@ For the Bm-Bcall-Detector
 
 The kernel is a template of a B call that the detector will use to find other calls in a dataset. The kernel is comprised of four segments. You will collect frequency (Hz) values at fixed time intervals (0, 1.5, 3, 4.5, and 10 seconds) for 30 excellent-quality B calls, each at least 24 hours apart, and average these values across all calls to determine the kernel. 
 
+![bcall](https://user-images.githubusercontent.com/54909460/178087051-b3945c0e-8e24-4386-a249-4ba069fdfa31.jpg)
+
 In SOCAL, kernels are typically made for the following months every year:
 - June
 - October
