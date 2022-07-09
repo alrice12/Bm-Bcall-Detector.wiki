@@ -100,7 +100,7 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 
 10. If everything looks correct, click Yes 
 
-    💡 **Tip 1:** If Example_params.m has the correct parameter values but they are incorrect in the popup, click No and try typing `which Example_params.m` in the command window. Begin at Step 6 and the correct values should appear in the pop up window
+    💡 **Tip 1:** If Example_params.m has the correct parameter values but they are incorrect in the popup, click No and try typing `which Example_params` in the command window. Begin at Step 6 and the correct values should appear in the pop up window
 
     💡 **Tip 2:** If the Project/Site/Deployment for the dataset you are trying to run is not found in the HARP database (or it’s in a different format), a box will pop up requesting you to manually enter in that information. If this happens, there will be no xml output, only xls.
 
