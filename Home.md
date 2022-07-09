@@ -8,7 +8,7 @@
 
 **Why:** Blue whale B calls are very stereotyped calls, making them ideally suited for spectrogram correlation. Automatic detection is much faster than manual logging and precision/recall rates above 80% can often be achieved with minimal verification of the data. 
 
-**Output:** XML file with the start times of individual B calls
+**Output:** XML and xls files with the start times of individual B calls
 
 ## Assumed knowledge
 
@@ -89,29 +89,45 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 
 6. Go to Remoras > Blue whale B detector
 
-8.	A box will pop up requesting the directory of the Example_params file. Enter or browse for the path to the file. Click continue. 
-9.	Another box will pop up where you can verify the parameters you entered in Example_params.m. Always verify and make sure you’re running the detector on the correct data and are using the correct variables. Click Yes. 
+7. A box will pop up requesting the path to Example_params.m. Enter or browse for the path to the file
 
-NOTE 1: sometimes when you’re running the detector more than once, even if you save the Example_params.m file with new values for each run, it doesn’t register the new values. To fix this you can either close and restart Triton or enter ‘which Example_params’ in the command window. Then when you run the detector the correct values should appear in the pop up window.)
-NOTE 2: If the Project/Site/Deployment you are trying to run is not found in the database (or it’s in a different format), a box will pop up requesting you to manually enter in that information. If this happens, there will be no xml output, only xls.
+   ![popup1](https://user-images.githubusercontent.com/54909460/178125046-06496c68-84de-421a-a037-947cfdfc6a48.png)
 
-10.	 The detector should start running through all the xwavs. 
+8. Click continue 
 
-11.	 When the detector is finished you should have both xls and XML output. 
+9. Another box will pop up where you can verify the parameters you entered in Example_params.m. **Always verify!** Make sure you will run the detector on the correct data, using the correct variables
 
-12.	 Right click on the newly created XML file and click ‘edit in Notepad++’. (If your computer does not have Notepad you can download it here: http://notepad-plus-plus.org/download/v6.5.1.html.) This will open the XML version of the automatic detections.
+   ![popup2](https://user-images.githubusercontent.com/54909460/178125052-176d3752-68ca-4f3c-8fe0-7e3f9250e991.png)
 
-13.	 Verify that the following are correct in the XML and edit if necessary:
-a.	Project
-b.	Site
-c.	Deployment
-d.	UserID
-e.	Start effort
-f.	End effort
+10. If everything looks correct, click Yes 
 
-Detections that occur from Feb – May will need to be manually checked for false detections. So, if your XML file has detections during those months you will need to open triton and check if there actually were calls for those detections. If you find that there is no call for a detection then you need to delete that entry in the XML file.
+💡 **Tip 1:** If Example_params.m has the correct parameter values but they are incorrect in the popup, click No and try typing `which Example_params.m` in the command window. Begin at Step 6 and the correct values should appear in the pop up window
 
-15.	 Whether or not you checked/deleted detections, SAVE the edited XML into a new folder (you don’t want to overwrite the unedited detections). For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
+💡 **Tip 2:** If the Project/Site/Deployment for the dataset you are trying to run is not found in the HARP database (or it’s in a different format), a box will pop up requesting you to manually enter in that information. If this happens, there will be no xml output, only xls.
 
-16.	 Once you have an XML file that has been checked for false calls, if necessary, it can be submitted to the database. For instructions on submitting to the database see ‘Tethys Tutorial’ powerpoint.
+11. The detector should start running through all the xwavs in your chosen directory. You can see its progress in the command window
+
+    ![running](https://user-images.githubusercontent.com/54909460/178125071-1b121f33-fdba-4f82-ac0b-a40790d2372c.png)
+
+12. When the detector is finished you should have both XML and xls output 
+
+13. Open the XML detection file with an XML editor ([Notepad++](https://notepad-plus-plus.org/downloads/) is a good one)
+
+14. Verify that the following are correct in the XML and edit if necessary:
+   - Project
+   - Site
+   - Deployment
+   - UserID
+   - Start effort
+   - End effort
+
+15. Detections that occur from February to May will need to be manually checked for false detections. If your XML file has detections during those months you will need to open the LTSA for the dataset in Triton and check if there actually were calls for those detections. If you find that there is no call for a detection, delete that entry in the XML file
+
+   💡 **Tip:** In SOCAL, blue whales B calls are rare from February to May and so the detector does not perform as well during these months. False detections can often be attributed to anthropogenic noise sources. 
+
+16. Whether or not you checked/deleted detections, save the edited XML into a new folder (you don’t want to overwrite the unedited detections)
+
+   💡 **Tip:** For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
+
+17. Once you have an XML file that has been checked for false calls, if necessary, it can be submitted to the Tethys database
 
