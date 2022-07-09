@@ -133,5 +133,5 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 
     💡 **Tip:** For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
 
-17. Once you have an XML file that has been checked for false calls, if necessary, it can be submitted to the Tethys database
+17. Once you have an XML file that has been checked for false calls, it can be submitted to the Tethys database
 
