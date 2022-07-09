@@ -24,7 +24,7 @@
 
 ### Setting up Nilus
 
-To run this detector, you must have a file called nilus.jar in a specific place in your MATLAB path (i.e., the static path MATLAB used to load
+To run this detector, you must have a file called nilus.jar in a specific place in your MATLAB path (i.e., the static path MATLAB uses to load
 Java classes). To automatically get this correctly configured:
 
 1. Close all instances of MATLAB and open a new one 
