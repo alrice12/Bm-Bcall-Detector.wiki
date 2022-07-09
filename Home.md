@@ -47,8 +47,7 @@ Java classes). To automatically get this correctly configured:
 
 6. Restart MATLAB when prompted
 
-💡**Tip:** Nilus is a standalone Java archive library. The Nilus package is an API that creates XML detection
-documents, which can be uploaded to the [Tethys](https://tethys.sdsu.edu/) database. If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
+💡**Tip:** Nilus is a standalone Java archive library. The Nilus package is an API that creates XML detection documents, which can be uploaded to the [Tethys](https://tethys.sdsu.edu/) database. If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
  
 ### Items you will need
 There a few things you need before you can jump in and run the Bm-Bcall-Detector:
