@@ -21,22 +21,30 @@
 
 To run this detector, you must have a file called nilus.jar in a specific place in your MATLAB path (i.e., the static path MATLAB used to load
 Java classes). To automatically get this correctly configured...
+
 1. Close all instances of MATLAB and open a new one 
+
 2. Remove any Triton folders from your MATLAB path 
+
 3. Add the 'triton_dev_sherbert' folder to the path with subfolders
+
 4. In the command window type `dbNilusInit();`
+
 5. If you receive the below message, everything was already configured correctly and you can take a look at [what you need](https://github.com/alrice12/Bm-Bcall-Detector/wiki#things-we-need) to run the detector
+
+![nilusinit](https://user-images.githubusercontent.com/54909460/178123377-e0f59b97-2f23-4a4c-8405-cec65ccb0b54.png)
 
 If you receive the following message:
 
 Type Y to get your path set up correctly
+
 6. Restart MATLAB when prompted
 
 If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
  
 
-### Things we need
-There a few things we need before we can jump in and run the Bm-Bcall-Detector:
+### Things you need
+There a few things you need before you can jump in and run the Bm-Bcall-Detector:
 
 1. [Groundtruth](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Groundtruth)
 
