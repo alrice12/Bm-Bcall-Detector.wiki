@@ -29,7 +29,7 @@ You will...
 
 5. Convert the remaining detections to a number format
 
-![excel-num-lg](https://user-images.githubusercontent.com/54909460/178084189-44867633-4ef1-4cd4-84e1-89c66158c940.png)
+   ![excel-num-lg](https://user-images.githubusercontent.com/54909460/178126185-b46ccb5d-57b6-42d6-970c-3bb7825ae866.png)
 
 6. Save the excel sheet to replace the unedited detector output
 
