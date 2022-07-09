@@ -15,12 +15,17 @@
 - Matlab basics
 - Opening LTSAs and logging calls in [Triton](https://github.com/MarineBioAcousticsRC/Triton)
 
+## Requirements
+- MATLAB 2012b (or later)
+- triton_dev_sherbert folder
+- triton1.93.20160524 - B call detector folder
+
 ## Getting started
 
 ### Setting up Nilus
 
 To run this detector, you must have a file called nilus.jar in a specific place in your MATLAB path (i.e., the static path MATLAB used to load
-Java classes). To automatically get this correctly configured...
+Java classes). To automatically get this correctly configured:
 
 1. Close all instances of MATLAB and open a new one 
 
@@ -32,18 +37,21 @@ Java classes). To automatically get this correctly configured...
 
 5. If you receive the below message, everything was already configured correctly and you can take a look at [what you need](https://github.com/alrice12/Bm-Bcall-Detector/wiki#things-we-need) to run the detector
 
-![nilusinit](https://user-images.githubusercontent.com/54909460/178123377-e0f59b97-2f23-4a4c-8405-cec65ccb0b54.png)
+   ![nilusinit_Y](https://user-images.githubusercontent.com/54909460/178123428-68fe4c86-818d-4a0b-ab12-0261198f963f.png)
 
-If you receive the following message:
+   If you receive the following message:
 
-Type Y to get your path set up correctly
+   ![nilusinit](https://user-images.githubusercontent.com/54909460/178123377-e0f59b97-2f23-4a4c-8405-cec65ccb0b54.png)
+
+   Type Y to get your path set up correctly
 
 6. Restart MATLAB when prompted
 
-If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
+💡**Tip:** Nilus is a standalone Java archive library. The Nilus package is an API that creates XML detection
+documents, which can be uploaded to the [Tethys](https://tethys.sdsu.edu/) database. If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
  
 
-### Things you need
+### Items you will need
 There a few things you need before you can jump in and run the Bm-Bcall-Detector:
 
 1. [Groundtruth](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Groundtruth)
