@@ -17,7 +17,7 @@ The same kernel can be used for all sites within in a region.
 
 ## Requirements
 - MATLAB 2013b
-- triton1.81.20161114-kernel code folder
+- triton1.81.20161114-kernel folder
 - kernel_gen.m
 - loadkernelPicks.m
 
