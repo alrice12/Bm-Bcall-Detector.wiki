@@ -39,7 +39,7 @@ You will...
 
 9. At line 6 you can enter the location of your disk or the location of the folder containing your manual picks
 
-![DPC](https://user-images.githubusercontent.com/54909460/178084590-93d193de-470a-4275-99a5-412863708b7a.png)
+   ![DPC](https://user-images.githubusercontent.com/54909460/178126237-5ff80f4a-bd8a-4d8e-8813-78e20b68b970.png)
 
 10. Run DetPickCompare
     - When prompted to select an xls file with manual picks, select the xls file that is the groundtruth for the dataset you are working with
@@ -51,7 +51,7 @@ You will...
     - Ideally, precision and recall will both be 0.85 or higher (try to stay close to that – higher is better)
     - When choosing the optimal threshold, keep in mind that you want to have a balance between precision and recall 
 
-![ROC](https://user-images.githubusercontent.com/54909460/178084610-5110210e-b07b-457d-b004-99d0602f7c30.png)
+      ![ROC](https://user-images.githubusercontent.com/54909460/178126298-e386f57d-68b8-4763-b395-b91150cf9ca8.png)
 
 12. Save your ROC curve (either in its own folder or in the folder containing the different thresholds) and make a note somewhere of the exact precision and recall values of the threshold you chose
 
