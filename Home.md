@@ -25,7 +25,7 @@ Java classes). To automatically get this correctly configured...
 2. Remove any Triton folders from your MATLAB path 
 3. Add the 'triton_dev_sherbert' folder to the path with subfolders
 4. In the command window type `dbNilusInit();`
-5. If you receive the below message, everything was already configured correctly and you can take a look at [what you need](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Home#Things-we-need) to run the detector
+5. If you receive the below message, everything was already configured correctly and you can take a look at [what you need](https://github.com/alrice12/Bm-Bcall-Detector/wiki#things-we-need) to run the detector
 
 If you receive the following message:
 
