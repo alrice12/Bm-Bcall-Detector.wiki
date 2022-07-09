@@ -54,7 +54,7 @@ There a few things you need before you can jump in and run the Bm-Bcall-Detector
 
 1. [Groundtruth](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Groundtruth)
 
-   The groundtruth is a series of manually logged calls that we will use to optimize detector performance for a given dataset.
+   The groundtruth is a series of manually logged calls that you will use to optimize detector performance for a given dataset.
 
 2. [Kernel](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Kernel)
 
