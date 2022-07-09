@@ -12,7 +12,7 @@
 
 ## Assumed knowledge
 
-- Matlab basics
+- MATLAB basics
 - Opening LTSAs and logging calls in [Triton](https://github.com/MarineBioAcousticsRC/Triton)
 
 ## Requirements
