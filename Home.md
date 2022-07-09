@@ -35,7 +35,7 @@ Java classes). To automatically get this correctly configured:
 
 4. In the command window type `dbNilusInit();`
 
-5. If you receive the below message, everything was already configured correctly and you can take a look at [what you need](https://github.com/alrice12/Bm-Bcall-Detector/wiki#things-we-need) to run the detector
+5. If you receive the below message, everything was already configured correctly and you can take a look at [what you need](https://github.com/alrice12/Bm-Bcall-Detector/wiki#items-you-will-need) to run the detector
 
    ![nilusinit_Y](https://user-images.githubusercontent.com/54909460/178123428-68fe4c86-818d-4a0b-ab12-0261198f963f.png)
 
