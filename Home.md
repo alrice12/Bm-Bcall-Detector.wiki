@@ -78,7 +78,7 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
      
      💡 **Tip:** The first line will have numbers 1-4 and the second line will have number 2-5. For example, the kernel shown below was 45.9, 45.4, 44.6, 44.1, and 43.4.
    - Line 11: Kernel name (the site/deployment # from which the kernel was made)
-   - Line 18: Threshold value (the number from 25 to 45 you selected when comparing your groundtruth against the detector performance)
+   - Line 18: Threshold value (the number from 25 to 45 you selected when comparing your groundtruth against the detector's performance)
 
      ![exampleparams-sm](https://user-images.githubusercontent.com/54909460/178124807-52c677b2-7678-4a9c-b658-ada54ea6f8b1.png)
 
