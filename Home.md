@@ -4,7 +4,7 @@
 
 **What:** Automatic detector for blue whale B calls
 
-**How:** Matches spectrograms of the sound recording in [Triton](https://github.com/MarineBioAcousticsRC/Triton.git) to a template spectrogram of a blue whale call, called the kernel. This template consists of the frequency at five time points (see figure below) from the third harmonic of a typical blue whale B call and must be updated within and between years.
+**How:** Matches spectrograms of the sound recording in [Triton](https://github.com/MarineBioAcousticsRC/Triton.git) to a template spectrogram of a blue whale call, called the kernel. This template consists of the frequency at five time points from the third harmonic of a typical blue whale B call. The kernel must be updated within and between years.
 
 **Why:** Blue whale B calls are very stereotyped calls, making them ideally suited for spectrogram correlation. Automatic detection is much faster than manual logging and precision/recall rates above 80% can often be achieved with minimal verification of the data. 
 
