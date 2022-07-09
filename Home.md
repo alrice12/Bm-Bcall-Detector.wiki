@@ -19,6 +19,22 @@
 
 ### Setting up Nilus
 
+To run this detector, you must have a file called nilus.jar in a specific place in your MATLAB path (i.e., the static path MATLAB used to load
+Java classes). To automatically get this correctly configured...
+1. Close all instances of MATLAB and open a new one 
+2. Remove any Triton folders from your MATLAB path 
+3. Add the 'triton_dev_sherbert' folder to the path with subfolders
+4. In the command window type `dbNilusInit();`
+5. If you receive the below message, everything was already configured correctly and you can take a look at [what you need](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Home#Things-we-need) to run the detector
+
+If you receive the following message:
+
+Type Y to get your path set up correctly
+6. Restart MATLAB when prompted
+
+If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
+ 
+
 ### Things we need
 There a few things we need before we can jump in and run the Bm-Bcall-Detector:
 
@@ -36,3 +52,42 @@ There a few things we need before we can jump in and run the Bm-Bcall-Detector:
 
 ## Run the detector
 Now that you have an appropriate groundtruth, kernel, and threshold for your dataset, you can start detecting blue whale B calls! 
+
+4.	Open the ‘Example_params.m’ file located in \triton1.93.20160524 - B call detector\Remoras\Blue Whale B Detector Remora. Update the following:
+a.	Input directory (location of xwav file you want to run the detector on)
+b.	Output directory (where you want the output detection files to be located)
+c.	Kernel values (the 5 numbers you came up with for the kernel). The first line will have numbers 1-4 and the second line will have number 2-5. For example, the kernel below was 45.9, 45.4, 44.6, 44.1, and 43.4.
+d.	Kernel name (the site/deployment from which the kernel was made)
+e.	Threshold value (the number 25-45 you came up with from comparing your groundtruth against the detector)
+
+5.	Save the Example_params.m file
+
+6.	Open Triton.
+7.	Go to Remoras  Blue whale B detector
+
+8.	A box will pop up requesting the directory of the Example_params file. Enter or browse for the path to the file. Click continue. 
+9.	Another box will pop up where you can verify the parameters you entered in Example_params.m. Always verify and make sure you’re running the detector on the correct data and are using the correct variables. Click Yes. 
+
+NOTE 1: sometimes when you’re running the detector more than once, even if you save the Example_params.m file with new values for each run, it doesn’t register the new values. To fix this you can either close and restart Triton or enter ‘which Example_params’ in the command window. Then when you run the detector the correct values should appear in the pop up window.)
+NOTE 2: If the Project/Site/Deployment you are trying to run is not found in the database (or it’s in a different format), a box will pop up requesting you to manually enter in that information. If this happens, there will be no xml output, only xls.
+
+10.	 The detector should start running through all the xwavs. 
+
+11.	 When the detector is finished you should have both xls and XML output. 
+
+12.	 Right click on the newly created XML file and click ‘edit in Notepad++’. (If your computer does not have Notepad you can download it here: http://notepad-plus-plus.org/download/v6.5.1.html.) This will open the XML version of the automatic detections.
+
+13.	 Verify that the following are correct in the XML and edit if necessary:
+a.	Project
+b.	Site
+c.	Deployment
+d.	UserID
+e.	Start effort
+f.	End effort
+
+Detections that occur from Feb – May will need to be manually checked for false detections. So, if your XML file has detections during those months you will need to open triton and check if there actually were calls for those detections. If you find that there is no call for a detection then you need to delete that entry in the XML file.
+
+15.	 Whether or not you checked/deleted detections, SAVE the edited XML into a new folder (you don’t want to overwrite the unedited detections). For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
+
+16.	 Once you have an XML file that has been checked for false calls, if necessary, it can be submitted to the database. For instructions on submitting to the database see ‘Tethys Tutorial’ powerpoint.
+
