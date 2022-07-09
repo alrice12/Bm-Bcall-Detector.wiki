@@ -41,7 +41,7 @@ The same kernel can be used for all sites within in a region.
 
 6. When a call is selected, change the FFT length to 8,000
 
-7. Using the cursor, draw a box around the call and press 🅱️ to input start and end timestamps into the Log window
+7. Using the cursor, draw a box around the call and press **B** to input start and end timestamps into the Log window
 
 8. Double check the timestamps are accurate
 
