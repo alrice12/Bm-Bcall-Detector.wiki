@@ -43,7 +43,7 @@ You should make one groundtruth for every deployment you want to detect B calls 
 
 9. Convert the column containing the start time of your calls into number format
 
-![excel-num](https://user-images.githubusercontent.com/54909460/178076886-1ff29003-89bc-4d33-a33d-c29a92e9c8e5.png)
+![excel-num](https://user-images.githubusercontent.com/54909460/178125977-aec93581-aa33-4f42-9310-e8482a3490a1.png)
 
 10. Save your log
 
