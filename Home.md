@@ -50,7 +50,6 @@ Java classes). To automatically get this correctly configured:
 💡**Tip:** Nilus is a standalone Java archive library. The Nilus package is an API that creates XML detection
 documents, which can be uploaded to the [Tethys](https://tethys.sdsu.edu/) database. If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
  
-
 ### Items you will need
 There a few things you need before you can jump in and run the Bm-Bcall-Detector:
 
@@ -69,17 +68,26 @@ There a few things you need before you can jump in and run the Bm-Bcall-Detector
 ## Run the detector
 Now that you have an appropriate groundtruth, kernel, and threshold for your dataset, you can start detecting blue whale B calls! 
 
-4.	Open the ‘Example_params.m’ file located in \triton1.93.20160524 - B call detector\Remoras\Blue Whale B Detector Remora. Update the following:
-a.	Input directory (location of xwav file you want to run the detector on)
-b.	Output directory (where you want the output detection files to be located)
-c.	Kernel values (the 5 numbers you came up with for the kernel). The first line will have numbers 1-4 and the second line will have number 2-5. For example, the kernel below was 45.9, 45.4, 44.6, 44.1, and 43.4.
-d.	Kernel name (the site/deployment from which the kernel was made)
-e.	Threshold value (the number 25-45 you came up with from comparing your groundtruth against the detector)
+1. Add the triton1.93.20160524 – B call detector folder to your MATLAB path
 
-5.	Save the Example_params.m file
+2. Open the Example_params.m file located in triton1.93.20160524 - B call detector\Remoras\Blue Whale B Detector Remora
 
-6.	Open Triton.
-7.	Go to Remoras  Blue whale B detector
+3. Update the following:
+   - Line 5: Input directory (location of xwav file you want to run the detector on)
+   - Line 6: Output directory (where you want the output detection files to be located)
+   - Line 9-10: Kernel values (the 5 numbers you came up with for the kernel)
+     
+     💡 **Tip:** The first line will have numbers 1-4 and the second line will have number 2-5. For example, the kernel shown below was 45.9, 45.4, 44.6, 44.1, and 43.4.
+   - Line 11: Kernel name (the site/deployment # from which the kernel was made)
+   - Line 18: Threshold value (the number from 25 to 45 you selected when comparing your groundtruth against the detector performance)
+
+     ![exampleparams-sm](https://user-images.githubusercontent.com/54909460/178124807-52c677b2-7678-4a9c-b658-ada54ea6f8b1.png)
+
+4. Save Example_params.m
+
+5. Open Triton
+
+6. Go to Remoras > Blue whale B detector
 
 8.	A box will pop up requesting the directory of the Example_params file. Enter or browse for the path to the file. Click continue. 
 9.	Another box will pop up where you can verify the parameters you entered in Example_params.m. Always verify and make sure you’re running the detector on the correct data and are using the correct variables. Click Yes. 
