@@ -121,7 +121,12 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
     - Start effort
     - End effort
 
+      ![xmloutput](https://user-images.githubusercontent.com/54909460/178125575-56f4b89c-14c2-4ec3-bcbe-ad6a359ddbb6.png)
+
 15. Detections that occur from February to May will need to be manually checked for false detections. If your XML file has detections during those months you will need to open the LTSA for the dataset in Triton and check if there actually were calls for those detections. If you find that there is no call for a detection, delete that entry in the XML file
+
+    ![xmldelete](https://user-images.githubusercontent.com/54909460/178125599-514b5500-9a38-41e3-a755-c0fe225e539c.png)
+
 
     💡 **Tip:** In SOCAL, blue whales B calls are rare from February to May and so the detector does not perform as well during these months. False detections can often be attributed to anthropogenic noise sources. 
 
