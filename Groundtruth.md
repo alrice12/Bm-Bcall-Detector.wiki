@@ -48,4 +48,4 @@ You should make one groundtruth for every deployment you want to detect B calls 
 10. Save your log
 
 ## Next steps
-If you've already [generated a kernel](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Kernel), you are now ready to [determine a threshold](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Threshold)
+If you've already [generated a kernel](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Kernel), you are now ready to [determine the threshold](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Threshold)
