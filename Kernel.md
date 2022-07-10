@@ -24,7 +24,7 @@ The same kernel can be used for all sites within in a region.
 ## Generate the kernel
 1. Update kernel_gen.m with the appropriate deployment information
 
-![kernelgen](https://user-images.githubusercontent.com/54909460/178086961-6aee2bd6-e205-4cb7-9213-163111ec5135.png)
+   ![kernelgen](https://user-images.githubusercontent.com/54909460/178126530-c5b007b3-2342-4d1d-b7bd-026c6215a229.png)
 
 2. Run Triton (you may need to remove other version of triton from your path to ensure that 'triton1.81.20161114-kernel' is the version that opens)
 
@@ -37,7 +37,7 @@ The same kernel can be used for all sites within in a region.
    - Optimal window settings for the spectrogram: 60 s plot length, 0-200 Hz, FFT 2000, Overlap 90%, Brightness 20 dB, Contrast 250%
    - You are looking for strong calls (good SNR)
 
-![callbox](https://user-images.githubusercontent.com/54909460/178086448-33749aab-b072-44c9-ae38-366a68083bd7.png)
+     ![callbox](https://user-images.githubusercontent.com/54909460/178126579-ebca40d7-3f15-4ae7-9417-4c978ea076c7.png)
 
 6. When a call is selected, change the FFT length to 8,000
 
@@ -47,7 +47,7 @@ The same kernel can be used for all sites within in a region.
 
 9. In the Log window, Select Tools > Generate kernel
 
-![logbox](https://user-images.githubusercontent.com/54909460/178086433-c1bdd9c5-ebfd-466e-aa48-5f274714bb04.png)
+   ![logbox](https://user-images.githubusercontent.com/54909460/178126596-718d065c-4d68-45d2-a784-a76c435dbc50.png)
 
 10. Look at the Current Folder window in MATLAB to see the new .mat file created
 
@@ -55,12 +55,12 @@ The same kernel can be used for all sites within in a region.
 
 12. Check the values to make sure they make sense
 
-![changenum](https://user-images.githubusercontent.com/54909460/178086573-e232fbd4-b3f3-4441-b250-526d38d8fa19.png)
+    ![changenum](https://user-images.githubusercontent.com/54909460/178126619-06549b39-883b-4731-b0fa-bffda94935fb.png)
 
 13. Log the call
-   - Log **after** you check the values in case you decide to scrap the call
+    - Log **after** you check the values in case you decide to scrap the call
 
-![logcall](https://user-images.githubusercontent.com/54909460/178086599-f22dba5a-f0ea-4b8b-815a-f5ada59b8095.png)
+      ![logcall](https://user-images.githubusercontent.com/54909460/178126652-a97daafe-e0dd-469a-9b49-02da1e3b1cf5.png)
 
 14. Skip 24 h ahead in the data and continue to scan for B calls, repeating steps 6-13 until you've measured at least 30 calls 
 
@@ -68,7 +68,7 @@ The same kernel can be used for all sites within in a region.
 
 16. Change the filename to reflect the names of the call mat files
 
-![loadkernpicks](https://user-images.githubusercontent.com/54909460/178086701-1d204f75-474d-44e1-91a5-233cb9bee0a9.png)
+    ![loadkernpicks](https://user-images.githubusercontent.com/54909460/178126689-73770c51-c91a-4551-847c-f6e1b430abc5.png)
 
 17. Run loadKernelPicks.m
     - If you get an error, that’s ok
