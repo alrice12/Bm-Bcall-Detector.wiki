@@ -13,7 +13,7 @@ In SOCAL, kernels are typically made for the following months every year:
 
 The same kernel can be used for all sites within in a region.
 
-💡**Tip:** the calls chosen must be at least 24 hours apart to ensure that the call template you create truly represents an "average" call. If the calls that were averaged occurred close together in time, there is a good chance they could be from the same whale. That would mean you've created a good call template that specific whale, but a bad template for the whole population. 
+💡 **Tip:** the calls chosen must be at least 24 hours apart to ensure that the call template you create truly represents an "average" call. If the calls that were averaged occur close together in time, there is a good chance they could be from the same whale. That would mean you've created a good call template that specific whale, but a bad template for the whole population. 
 
 ## Requirements
 - MATLAB 2013b
