@@ -18,8 +18,13 @@ You will...
 
 ## Determine the threshold
 
-1. Complete steps 1-11 of [running the detector](https://github.com/alrice12/Bm-Bcall-Detector/wiki#run-the-detector)
-   - For Step 4 the input directory should contain **one** xwav file instead of a whole directory and the threshold value should be set to 25
+1. Complete Steps 1-12 of [running the detector](https://github.com/alrice12/Bm-Bcall-Detector/wiki#run-the-detector)
+   - For Step 3 the input directory should contain **one** xwav file instead of a whole directory and the threshold value should be set to 25
+   - If you get the error 
+
+     > Undefined function or variable 'Detections' 
+
+     make sure MATLAB is looking in the right place for nilus.jar by modifying your javaclasspath. If you don't know what nilus.jar is, follow the set up directions for the [Bm-Bcall-Detector](https://github.com/alrice12/Bm-Bcall-Detector/wiki#setting-up-nilus). 
 
 2. Once Matlab has finished running, open the xls containing the automatic detections
 
