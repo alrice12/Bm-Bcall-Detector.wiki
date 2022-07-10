@@ -43,7 +43,7 @@ Java classes). To automatically get this correctly configured:
 
    ![nilusinit](https://user-images.githubusercontent.com/54909460/178123377-e0f59b97-2f23-4a4c-8405-cec65ccb0b54.png)
 
-   Type Y to get your path set up correctly
+   Type `Y` to get your path set up correctly
 
 6. Restart MATLAB when prompted
 
