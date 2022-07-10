@@ -26,7 +26,7 @@ The same kernel can be used for all sites within in a region.
 
    ![kernelgen](https://user-images.githubusercontent.com/54909460/178126530-c5b007b3-2342-4d1d-b7bd-026c6215a229.png)
 
-2. Run Triton (you may need to remove other version of triton from your path to ensure that 'triton1.81.20161114-kernel' is the version that opens)
+2. Run Triton (you may need to remove other version of Triton from your path to ensure that 'triton1.81.20161114-kernel' is the version that opens)
 
 3. Open the appropriate LTSA and create a log for B calls
 
