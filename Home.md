@@ -72,7 +72,7 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 2. Open the Example_params.m file located in triton1.93.20160524 - B call detector\Remoras\Blue Whale B Detector Remora
 
 3. Update the following:
-   - Line 5: Input directory (location of xwav file you want to run the detector on)
+   - Line 5: Input directory (location of xwav files you want to run the detector on)
    - Line 6: Output directory (where you want the output detection files to be located)
    - Line 9-10: Kernel values (the 5 numbers you came up with for the kernel)
      
