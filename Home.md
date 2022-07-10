@@ -68,7 +68,7 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 
 1. Add the *triton1.93.20160524 – B call detector* folder to your MATLAB path
 
-2. Open *Example_params.m*, located in *triton1.93.20160524 - B call detector\Remoras\Blue Whale B Detector Remora*
+2. Open *Example_params.m*, located in *triton1.93.20160524 - B call detector*\*Remoras*\*Blue Whale B Detector Remora*
 
 3. Update the following:
    - Line 5: Input directory (location of xwav files you want to run the detector on)
