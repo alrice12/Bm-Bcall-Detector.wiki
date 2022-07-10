@@ -17,21 +17,20 @@
 
 ## Requirements
 - MATLAB 2012b (or later)
-- triton_dev_sherbert folder
-- triton1.93.20160524 - B call detector folder
+- *triton_dev_sherbert* folder
+- *triton1.93.20160524 - B call detector* folder
 
 ## Getting started
 
 ### Setting up Nilus
 
-To run this detector, you must have a file called nilus.jar in a specific place in your MATLAB path (i.e., the static path MATLAB uses to load
-Java classes). To automatically get this correctly configured:
+To run this detector, you must have a file called *nilus.jar* in a specific place in your MATLAB path (i.e., the static path MATLAB uses to load Java classes). To automatically get this correctly configured:
 
 1. Close all instances of MATLAB and open a new one 
 
-2. Remove any Triton folders from your MATLAB path 
+2. Remove any *Triton* folders from your MATLAB path 
 
-3. Add the 'triton_dev_sherbert' folder to the path with subfolders
+3. Add the *triton_dev_sherbert* folder to the path with subfolders
 
 4. In the command window type `dbNilusInit();`
 
@@ -67,40 +66,40 @@ There a few things you need before you can jump in and run the Bm-Bcall-Detector
 ## Run the detector
 Now that you have an appropriate groundtruth, kernel, and threshold for your dataset, you can start detecting blue whale B calls! 
 
-1. Add the triton1.93.20160524 – B call detector folder to your MATLAB path
+1. Add the *triton1.93.20160524 – B call detector* folder to your MATLAB path
 
-2. Open the Example_params.m file located in triton1.93.20160524 - B call detector\Remoras\Blue Whale B Detector Remora
+2. Open *Example_params.m*, located in *triton1.93.20160524 - B call detector\Remoras\Blue Whale B Detector Remora*
 
 3. Update the following:
    - Line 5: Input directory (location of xwav files you want to run the detector on)
    - Line 6: Output directory (where you want the output detection files to be located)
    - Line 9-10: Kernel values (the 5 numbers you came up with for the kernel)
      
-     💡 **Tip:** The first line will have numbers 1-4 and the second line will have number 2-5. For example, the kernel shown below was 45.9, 45.4, 44.6, 44.1, and 43.4.
+     💡 **Tip:** The first line will have numbers 1-4 and the second line will have numbers 2-5. For example, the kernel shown below was 45.9, 45.4, 44.6, 44.1, and 43.4.
    - Line 11: Kernel name (the site/deployment # from which the kernel was made)
    - Line 18: Threshold value (the number from 25 to 45 you selected when comparing your groundtruth against the detector's performance)
 
      ![exampleparams-sm](https://user-images.githubusercontent.com/54909460/178124807-52c677b2-7678-4a9c-b658-ada54ea6f8b1.png)
 
-4. Save Example_params.m
+4. Save *Example_params.m*
 
-5. Open Triton
+5. Open *Triton*
 
-6. Go to Remoras > Blue whale B detector
+6. Go to *Remoras* > *Blue whale B detector*
 
-7. A box will pop up requesting the path to Example_params.m. Enter or browse for the path to the file
+7. A box will pop up requesting the path to *Example_params.m*. Enter or browse for the path to the file
 
    ![popup1](https://user-images.githubusercontent.com/54909460/178125046-06496c68-84de-421a-a037-947cfdfc6a48.png)
 
-8. Click continue 
+8. Click *continue* 
 
-9. Another box will pop up where you can verify the parameters you entered in Example_params.m. **Always verify!** Make sure you will run the detector on the correct data, using the correct variables
+9. Another box will pop up where you can verify the parameters you entered in *Example_params.m*. **Always verify!** Make sure you will run the detector on the correct data, using the correct variables
 
    ![popup2](https://user-images.githubusercontent.com/54909460/178125052-176d3752-68ca-4f3c-8fe0-7e3f9250e991.png)
 
-10. If everything looks correct, click Yes 
+10. If everything looks correct, click *Yes* 
 
-    💡 **Tip 1:** If Example_params.m has the correct parameter values but they are incorrect in the pop-up window, click No and try typing `which Example_params` in the command window. Begin at Step 6 and the correct values should appear in the pop-up window
+    💡 **Tip 1:** If *Example_params.m* has the correct parameter values but they are incorrect in the pop-up window, click *No* and try typing `which Example_params` in the command window. Begin at Step 6 and the correct values should appear in the pop-up window
 
     💡 **Tip 2:** If the Project/Site/Deployment for the dataset you are trying to run is not found in the HARP database (or it’s in a different format), a box will pop up requesting you to manually enter in that information. If this happens, there will be no xml output, only xls.
 
@@ -122,14 +121,14 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 
       ![xmloutput](https://user-images.githubusercontent.com/54909460/178125575-56f4b89c-14c2-4ec3-bcbe-ad6a359ddbb6.png)
 
-15. Detections that occur from February to May will need to be manually checked for false detections. If your XML file has detections during those months you will need to open the LTSA for the dataset in Triton and check if there actually were calls for those detections. If you find that there is no call for a detection, delete that entry in the XML file
+15. Detections that occur from February to May will need to be manually checked for false detections. If your XML file has detections during those months you will need to open the LTSA for the dataset in *Triton* and check if there actually were calls for those detections. If you find that there is no call for a detection, delete that entry in the XML file
 
     ![xmldelete](https://user-images.githubusercontent.com/54909460/178125599-514b5500-9a38-41e3-a755-c0fe225e539c.png)
 
 
     💡 **Tip:** In SOCAL, blue whales B calls are rare from February to May and so the detector does not perform as well during these months. False detections can often be attributed to anthropogenic noise sources. 
 
-16. Save the edited XML into a new folder, regardless of whether you checked/deleted detections (you don’t want to overwrite the unedited detections)
+16. *Save* the edited XML into a new folder, regardless of whether you checked/deleted detections (you don’t want to overwrite the unedited detections)
 
     💡 **Tip:** For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
 
