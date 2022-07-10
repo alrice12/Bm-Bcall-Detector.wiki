@@ -6,7 +6,7 @@ For the Bm-Bcall-Detector
 After [creating a groundtruth](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Groundtruth) and [generating a kernel](https://github.com/alrice12/Bm-Bcall-Detector/wiki/Kernel), you must determine the optimal detector threshold for your dataset. Only then can you run the detector on the full dataset. 
 
 You will...
-- Run the detector on one xwav file at incremental thresholds (💡**Tip:** this will be the xwav that covers the same time period as your groundtruth)
+- Run the detector on one xwav file at incremental thresholds (💡 **Tip:** this will be the xwav that covers the same time period as your groundtruth)
 - Compare the detector output at these thresholds to your groundtruth
 - Choose the threshold that has the highest precision and recall 
 
