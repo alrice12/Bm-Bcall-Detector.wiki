@@ -45,7 +45,7 @@ The same kernel can be used for all sites within in a region.
 
 8. Double check the timestamps are accurate
 
-9. In the Log window, Select Tools > Generate kernel
+9. In the Log window, select Tools > Generate kernel
 
    ![logbox](https://user-images.githubusercontent.com/54909460/178126596-718d065c-4d68-45d2-a784-a76c435dbc50.png)
 
