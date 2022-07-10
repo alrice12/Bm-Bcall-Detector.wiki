@@ -66,12 +66,12 @@ The same kernel can be used for all sites within in a region.
 
 15. Once you’ve finished picking calls, open loadKernelPicks.m
 
-16. Change the filename to reflect the names of the call mat files
+16. Change the filename to reflect the names of the call .mat files
 
     ![loadkernpicks](https://user-images.githubusercontent.com/54909460/178126689-73770c51-c91a-4551-847c-f6e1b430abc5.png)
 
 17. Run loadKernelPicks.m
-    - If you get an error, that’s ok
+    - If you get an error, that’s okay
     - Double check that the Calls variable is as big as you expect (number of calls x 5 points)
     - The kernel variable is the average of all the calls you measured
  
