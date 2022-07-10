@@ -129,7 +129,7 @@ Now that you have an appropriate groundtruth, kernel, and threshold for your dat
 
     💡 **Tip:** In SOCAL, blue whales B calls are rare from February to May and so the detector does not perform as well during these months. False detections can often be attributed to anthropogenic noise sources. 
 
-16. Whether or not you checked/deleted detections, save the edited XML into a new folder (you don’t want to overwrite the unedited detections)
+16. Save the edited XML into a new folder, regardless of whether you checked/deleted detections (you don’t want to overwrite the unedited detections)
 
     💡 **Tip:** For each automatic detection you want to have a raw detection file and a checked detection file (representing what the detector gave you and what you’re actually going to use for call count analysis, respectively).
 
