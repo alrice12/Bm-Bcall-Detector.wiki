@@ -38,9 +38,9 @@ You will...
 
 6. Save the excel sheet to replace the unedited detector output
 
-7. The optimal threshold should be somewhere from 25-45. Continue to run the detector on the same xwav, increasing the threshold by 2 each time you run it. 
+7. The optimal threshold should be somewhere from 25-45. Continue to run the detector on the same xwav, increasing the threshold by 2 each time you run it 
 
-8. Once you have run through all the thresholds, edited each xls file so that it contains only detections within the timespan of your manual groundtruth, and converted all detections into a number format, open DetPickCompare.m.
+8. Once you have run through all the thresholds, edited each xls file so that it contains only detections within the timespan of your manual groundtruth, and converted all detections into a number format, open DetPickCompare.m
 
 9. At line 6 you can enter the location of your disk or the location of the folder containing your manual picks
 
