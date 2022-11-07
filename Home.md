@@ -49,7 +49,7 @@ To run this detector, you must have a file called *nilus.jar* in a specific plac
 
 💡 **Tip:** Nilus is a standalone Java archive library. The Nilus package is an API that creates XML detection documents, which can be uploaded to the [Tethys](https://tethys.sdsu.edu/) database. If you'd like a more detailed description of Nilus, read [this](https://tethys.sdsu.edu/distribution/2.2/docs/Tethys-Nilus-XMLGenerationInterface.pdf)
 
-Getting Nilus set up can be tricky, and the above steps don't always work based on an individual's computer set up. Ultimately, `dbNilusInit()` is trying to create a *javaclasspath.txt* file in the directory '*C:* \ *Users* \ *...* \ *Documents* \ *MATLAB*', where '*...*' is the name of the User Account you are currently using. If you are struggling to get Nilus to function properly, you can always create the *javaclasspath.txt* file yourself. In *javaclasspath.txt* you want to place the path to the *nilus.jar* file, which is ''. 
+Getting Nilus set up can be tricky, and the above steps don't always work based on an individual's computer set up. Ultimately, `dbNilusInit()` is trying to create a *javaclasspath.txt* file in the directory '*C:* \ *Users* \ *...* \ *Documents* \ *MATLAB*', where '*...*' is the name of the User Account you are currently using. If you are struggling to get Nilus to function properly, you can always create the *javaclasspath.txt* file yourself. In *javaclasspath.txt* you want to place the path to the *nilus.jar* file, which is '*...* \ *Orig B call detector* \ *triton_dev_sherbert* \ *java* \ *dependency* \ *nilus.jar*'. 
  
 ### Items you will need
 There a few things you need before you can jump in and run the Bm-Bcall-Detector:
